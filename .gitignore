@@ -1,0 +1,5 @@
+# Excluir el artículo en PDF y cachés de Python
+articulo_cartero_chino_APA7.pdf
+*.pdf
+__pycache__/
+*.py[cod]
